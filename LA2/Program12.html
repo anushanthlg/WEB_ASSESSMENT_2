@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Portal</title>
+
+    <style>
+        
+        body {
+            background-color: skyblue;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        
+        h1 {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        
+        .nav {
+            text-align: center;
+            margin: 20px;
+        }
+
+        .nav a {
+            background-color: darkblue;
+            color: white;
+            padding: 10px 15px;
+            margin: 5px;
+            text-decoration: none;
+            border-radius: 5px;
+            display: inline-block;
+        }
+
+        .nav a:hover {
+            background-color: navy;
+        }
+
+        
+        .section {
+            background-color: darkblue;
+            color: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 60%;
+            border-radius: 10px;
+        }
+
+        
+        input, select {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        
+        button {
+            background-color: white;
+            color: darkblue;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: lightgray;
+        }
+
+        
+        .submit-section {
+            text-align: center;
+        }
+    </style>
+
+    <script>
+        function showMessage() {
+            alert("Form Submitted Successfully");
+        }
+    </script>
+
+</head>
+<body>
+
+    
+    <h1>Student Registration Portal</h1>
+
+    
+    <div class="nav">
+        <a href="#personal">Personal Information</a>
+        <a href="#academic">Academic Details</a>
+        <a href="#address">Address Information</a>
+        <a href="#account">Account Credentials</a>
+    </div>
+
+    
+    <form onsubmit="showMessage()">
+
+        
+        <div class="section" id="personal">
+            <h2>Personal Information</h2>
+
+            Full Name:
+            <input type="text" required>
+
+            Date of Birth:
+            <input type="date" required>
+
+            Gender:
+            <select required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+
+            Email Address:
+            <input type="email" required>
+
+            Mobile Number:
+            <input type="text" required>
+        </div>
+
+        
+        <div class="section" id="academic">
+            <h2>Academic Details</h2>
+
+            Register Number:
+            <input type="text" required>
+
+            Degree Program:
+            <input type="text" required>
+
+            Department:
+            <input type="text" required>
+
+            Year of Study:
+            <select required>
+                <option value="">Select Year</option>
+                <option>1st Year</option>
+                <option>2nd Year</option>
+                <option>3rd Year</option>
+                <option>4th Year</option>
+            </select>
+        </div>
+
+        
+        <div class="section" id="address">
+            <h2>Address Information</h2>
+
+            Door Number:
+            <input type="text" required>
+
+            Street Name:
+            <input type="text" required>
+
+            City:
+            <input type="text" required>
+
+            State:
+            <input type="text" required>
+
+            Pincode:
+            <input type="text" required>
+        </div>
+
+        
+        <div class="section" id="account">
+            <h2>Account Credentials</h2>
+
+            Username:
+            <input type="text" required>
+
+            Password:
+            <input type="password" required>
+
+            Confirm Password:
+            <input type="password" required>
+
+            <div class="submit-section">
+                <button type="submit">Submit</button>
+            </div>
+        </div>
+
+    </form>
+
+</body>
+<footer>
+    <p>Anushanth L G</p>
+    <p>24BCE2094</p>
+</footer>
+
+</html>
